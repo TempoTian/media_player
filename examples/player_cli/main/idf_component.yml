@@ -1,0 +1,5 @@
+## IDF Component Manager Manifest File
+dependencies:
+  media_player:
+    override_path: "../../../../media_player"
+  tempotian/codec_board: "*"
